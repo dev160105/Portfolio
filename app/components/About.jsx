@@ -4,17 +4,17 @@ import { motion } from 'framer-motion';
 
 export default function About() {
   const infoBoxes = [
-    { 
+    {
       title: 'EDUCATION',
-      content: 'Concordia University\nBachelor of Computer Science\n(In Progress)'
+      content: 'Concordia University\nB.Sc. Computer Science'
     },
     { 
-      title: 'TECH STACK',
-      content: 'React, Next.js, FastAPI\nPostgreSQL, Python'
+      title: 'COURSES',
+      content: 'Artificial Intelligence\nMachine Learning\nWeb Programming\nOS, Data Structures\nAlgorithms & Analysis'
     },
-    { 
+    {
       title: 'LOCATION',
-      content: 'Montreal, Canada\nOpen to relocation'
+      content: 'Montreal, Canada'
     },
     { 
       title: 'INTERESTS',
@@ -26,26 +26,18 @@ export default function About() {
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
-      transition: {
-        staggerChildren: 0.1,
-        delayChildren: 0.2,
-      },
+      transition: { staggerChildren: 0.1, delayChildren: 0.2 },
     },
   };
 
   const itemVariants = {
     hidden: { opacity: 0, y: 20 },
-    visible: {
-      opacity: 1,
-      y: 0,
-      transition: { duration: 0.6 },
-    },
+    visible: { opacity: 1, y: 0, transition: { duration: 0.6 } },
   };
 
   return (
     <section id="about" className="py-24 px-4">
       <div className="max-w-4xl mx-auto">
-        {/* Section Title */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -58,7 +50,6 @@ export default function About() {
           </h2>
         </motion.div>
 
-        {/* Main Content Grid */}
         <motion.div
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
@@ -79,13 +70,13 @@ export default function About() {
             }}
           >
             <p className="text-sm sm:text-base text-[#c7d5e0] mb-4 leading-relaxed">
-              I am a Computer Science student at Concordia University who enjoys building systems from the ground up. I like working on backend-heavy problems such as API design, database modeling, and deploying applications that actually run in production.
+              I am a Computer Science student at Concordia University who enjoys building systems from the ground up. I like working on backend-heavy problems, API design, database modeling, and deploying applications that actually run in production.
             </p>
             <p className="text-sm sm:text-base text-[#c7d5e0] mb-4 leading-relaxed">
-              I prefer structured problem solving and thinking through edge cases rather than just focusing on UI. A lot of my learning comes from building projects end to end, designing the backend, connecting the frontend, and handling deployment and infrastructure myself.
+              Outside of web development, I work on AI and ML projects: graph neural networks, deep learning for medical imaging, and NLP systems. I prefer structured problem solving and thinking through edge cases over just focusing on UI.
             </p>
             <p className="text-sm sm:text-base text-[#c7d5e0] leading-relaxed">
-              Outside of coursework, I spend most of my time building and refining personal projects, improving my understanding of system design, and writing cleaner, more maintainable code.
+              A lot of my learning comes from building projects end to end, designing the backend, connecting the frontend, and handling deployment and infrastructure myself.
             </p>
           </motion.div>
 

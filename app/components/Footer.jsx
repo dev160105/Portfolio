@@ -23,7 +23,7 @@ export default function Footer() {
           className="flex flex-col sm:flex-row items-center justify-between gap-6"
         >
           {/* Copyright */}
-          <p className="text-sm text-slate-500 font-sans">
+          <p className="text-sm text-slate-500 font-mono">
             © 2026 Dev Dalsania. Crafted in Montreal.
           </p>
 

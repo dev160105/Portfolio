@@ -4,24 +4,28 @@ import { motion } from 'framer-motion';
 
 const techStackCategories = [
   {
-    category: 'Backend',
-    technologies: ['FastAPI', 'Python'],
+    category: 'Languages',
+    technologies: ['Python', 'JavaScript', 'TypeScript', 'Java', 'SQL', 'HTML/CSS'],
+  },
+  {
+    category: 'AI / ML',
+    technologies: ['PyTorch', 'PyTorch Geometric', 'scikit-learn', 'NumPy', 'pandas', 'GATv2', 'CNNs', 'NLP', 'Grad-CAM'],
   },
   {
     category: 'Frontend',
-    technologies: ['React', 'Next.js', 'TypeScript', 'JavaScript', 'Tailwind CSS'],
+    technologies: ['React', 'Next.js', 'React Native (Expo)', 'Tailwind CSS'],
   },
   {
-    category: 'Databases',
-    technologies: ['PostgreSQL'],
+    category: 'Backend',
+    technologies: ['FastAPI', 'Node.js'],
   },
   {
     category: 'Infrastructure',
-    technologies: ['AWS EC2', 'AWS S3', 'Docker'],
+    technologies: ['AWS', 'Docker', 'Kubernetes', 'PostgreSQL', 'Vercel', 'Render', 'Git'],
   },
   {
     category: 'Tools',
-    technologies: ['Git', 'GitHub', 'VS Code'],
+    technologies: ['Claude Code', 'Cursor', 'Linux', 'Figma', 'Procreate'],
   },
 ];
 
@@ -30,20 +34,13 @@ export default function TechStack() {
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
-      transition: {
-        staggerChildren: 0.1,
-        delayChildren: 0.2,
-      },
+      transition: { staggerChildren: 0.1, delayChildren: 0.2 },
     },
   };
 
   const itemVariants = {
     hidden: { opacity: 0, y: 20 },
-    visible: {
-      opacity: 1,
-      y: 0,
-      transition: { duration: 0.6 },
-    },
+    visible: { opacity: 1, y: 0, transition: { duration: 0.6 } },
   };
 
   return (

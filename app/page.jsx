@@ -15,7 +15,16 @@ export default function Home() {
   const { theme } = useTheme();
 
   return (
-    <main className="relative min-h-screen bg-[#0f1419] overflow-x-hidden">
+    <main
+      className="relative min-h-screen bg-[#0f1419] overflow-x-hidden"
+      style={{
+        '--theme-primary': theme.primary,
+        '--theme-secondary': theme.secondary,
+        '--theme-accent': theme.accent,
+        '--theme-card-bg': theme.cardBg,
+        '--theme-nav-bg': theme.navBg,
+      }}
+    >
       {/* Fixed sky background */}
       <div className="fixed inset-0 overflow-hidden pointer-events-none z-0">
         {/* Static base layer (1.png) */}

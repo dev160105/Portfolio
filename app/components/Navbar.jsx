@@ -2,10 +2,12 @@
 
 import { useState } from 'react';
 import { motion } from 'framer-motion';
+import { useTheme } from '../context/ThemeContext';
 import Link from 'next/link';
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
+  const { theme } = useTheme();
 
   const navItems = [
     { label: '→ Home', href: '#home' },
@@ -13,12 +15,13 @@ export default function Navbar() {
     { label: '→ Tech Stack', href: '#techstack' },
     { label: '→ About', href: '#about' },
     { label: '→ Contact', href: '#contact' },
-    { label: '📄 RESUME', href: '/Resume/Dev Resume -  Summer 2026.pdf', isExternal: true },
+    { label: '📄 RESUME', href: '/Resume/Dev_Resume_2026_1.pdf', isExternal: true },
   ];
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 border-b-4 border-b-[#66c0f4] backdrop-blur-lg py-3" style={{
-      backgroundColor: 'rgba(23, 26, 33, 0.3)',
+    <nav className="fixed top-0 left-0 right-0 z-50 border-b-4 backdrop-blur-lg py-3" style={{
+      backgroundColor: theme.navBg,
+      borderBottomColor: theme.secondary,
       boxShadow: '0 4px 0px rgba(0, 0, 0, 0.2)',
     }}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-center">
@@ -30,14 +33,16 @@ export default function Navbar() {
               href={item.href}
               target={item.isExternal ? '_blank' : undefined}
               rel={item.isExternal ? 'noopener noreferrer' : undefined}
-              className="px-3 py-1.5 text-sm font-pixel border-t-2 border-t-[#66c0f4] border-x-0 border-b-0 transition-colors"
+              className="px-3 py-1.5 text-sm font-pixel border-t-2 border-x-0 border-b-0 transition-colors backdrop-blur-lg"
               style={{
-                backgroundColor: item.isExternal ? 'rgba(164, 208, 7, 0.2)' : 'rgba(23, 26, 33, 0.5)',
-                color: item.isExternal ? '#a4d007' : '#c7d5e0',
+                backgroundColor: theme.cardBg,
+                borderTopColor: theme.secondary,
+                color: item.isExternal ? theme.accent : '#c7d5e0',
+                boxShadow: '2px 2px 0px rgba(0, 0, 0, 0.35)',
               }}
               whileHover={{
-                backgroundColor: item.isExternal ? 'rgba(164, 208, 7, 0.4)' : 'rgba(102, 192, 244, 0.3)',
-                color: item.isExternal ? '#a4d007' : '#66c0f4',
+                backgroundColor: 'rgba(102, 192, 244, 0.2)',
+                color: item.isExternal ? theme.accent : theme.secondary,
               }}
               whileTap={{ scale: 0.95 }}
             >
@@ -48,10 +53,11 @@ export default function Navbar() {
 
         {/* Mobile Menu Button */}
         <button
-          className="md:hidden p-1.5 border-t-2 border-t-[#66c0f4] border-x-0 border-b-0"
+          className="md:hidden p-1.5 border-t-2 border-x-0 border-b-0 backdrop-blur-lg"
           style={{
-            backgroundColor: 'rgba(23, 26, 33, 0.5)',
-            color: '#f3e691',
+            backgroundColor: theme.cardBg,
+            borderTopColor: theme.secondary,
+            color: theme.primary,
           }}
           onClick={() => setIsOpen(!isOpen)}
         >
@@ -68,8 +74,11 @@ export default function Navbar() {
       {/* Mobile Menu */}
       {isOpen && (
         <motion.div
-          className="md:hidden border-t-2 border-t-[#66c0f4] mt-2 pt-2"
-          style={{ backgroundColor: 'rgba(23, 26, 33, 0.5)' }}
+          className="md:hidden border-t-2 mt-2 pt-2 backdrop-blur-lg"
+          style={{
+            backgroundColor: theme.navBg,
+            borderTopColor: theme.secondary,
+          }}
           initial={{ opacity: 0, height: 0 }}
           animate={{ opacity: 1, height: 'auto' }}
           exit={{ opacity: 0, height: 0 }}
@@ -81,11 +90,12 @@ export default function Navbar() {
                 href={item.href}
                 target={item.isExternal ? '_blank' : undefined}
                 rel={item.isExternal ? 'noopener noreferrer' : undefined}
-                className="text-center px-3 py-1.5 text-sm font-pixel border-t-2 border-x-0 border-b-0 transition-colors w-fit"
+                className="text-center px-3 py-1.5 text-sm font-pixel border-t-2 border-x-0 border-b-0 transition-colors w-fit backdrop-blur-lg"
                 style={{
-                  backgroundColor: item.isExternal ? 'rgba(164, 208, 7, 0.2)' : 'rgba(23, 26, 33, 0.5)',
-                  borderTopColor: item.isExternal ? '#a4d007' : '#66c0f4',
-                  color: item.isExternal ? '#a4d007' : '#c7d5e0',
+                  backgroundColor: theme.cardBg,
+                  borderTopColor: theme.secondary,
+                  color: item.isExternal ? theme.accent : '#c7d5e0',
+                  boxShadow: '2px 2px 0px rgba(0, 0, 0, 0.35)',
                 }}
                 onClick={() => setIsOpen(false)}
               >

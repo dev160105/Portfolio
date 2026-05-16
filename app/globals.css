@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=VT323&family=Press+Start+2P&family=Inter:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=VT323&family=Press+Start+2P&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -53,7 +53,7 @@ html {
 body {
   background-color: #0f1419;
   color: #c7d5e0;
-  font-family: 'Inter', sans-serif;
+  font-family: 'JetBrains Mono', monospace;
 }
 
 /* Steam Summer Sale Color Palette */
@@ -117,6 +117,34 @@ body {
   box-shadow: 10px 10px 0px rgba(0, 0, 0, 1);
   border-color: #66c0f4;
 }
+
+/* Hero avatar styling */
+.avatar-frame {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  border: 4px solid var(--theme-secondary, #66c0f4);
+  background: linear-gradient(135deg, rgba(23, 26, 33, 0.9), rgba(27, 40, 56, 0.9));
+  box-shadow: 6px 6px 0px rgba(0, 0, 0, 0.6), inset 0 0 0 2px color-mix(in srgb, var(--theme-primary, #f3e691) 35%, transparent);
+}
+
+.avatar-inner {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: radial-gradient(circle at 30% 20%, color-mix(in srgb, var(--theme-secondary, #66c0f4) 25%, transparent), rgba(23, 26, 33, 0.6));
+  box-shadow: inset 0 0 18px rgba(0, 0, 0, 0.5);
+}
+
+.avatar-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 15%;
+  image-rendering: auto;
+}
+
 
 /* Floating animation for decorations */
 @keyframes float {
