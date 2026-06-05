@@ -2,8 +2,8 @@ import './globals.css';
 import { ThemeProvider } from './context/ThemeContext';
 
 export const metadata = {
-  title: 'Dev Dalsania - Creative Engineer',
-  description: 'Portfolio of Dev Dalsania, a Full Stack Developer and Creative Engineer based in Montreal. Building intuitive interfaces and scalable systems.',
+  title: 'Dev Dalsania',
+  description: 'Portfolio of Dev Dalsania, a Full Stack Developer and CS student at Concordia University in Montreal.',
 };
 
 export default function RootLayout({ children }) {

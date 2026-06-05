@@ -139,7 +139,9 @@ export default function Contact() {
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center items-center">
               <motion.a
-                href={`mailto:${email}?subject=Hey%20Dev%20Dalsania!&body=I%20wanted%20to%20reach%20out...`}
+                href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(email)}&su=Hey%20Dev%20Dalsania!&body=I%20wanted%20to%20reach%20out...`}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-block px-8 py-3 border-2 border-[#a4d007] text-[#a4d007] font-pixel text-sm font-bold transition-all duration-200 cursor-pointer"
                 style={{
                   backgroundColor: 'rgba(164, 208, 7, 0.1)',

@@ -19,6 +19,13 @@ const projects = [
     images: ['/screenshots/MovieFind1.jpg', '/screenshots/MovieFind2.jpg', '/screenshots/MovieFind3.jpg', '/screenshots/MovieFind4.jpg', '/screenshots/MovieFind5.jpg'],
   },
   {
+    title: 'Parler',
+    description: 'French language learning app with spaced repetition and AI-driven feedback. Covers A1–A2 vocabulary, verb conjugation, and listening exercises. Full auth via Supabase with progress sync across sessions.',
+    tags: ['React', 'Supabase', 'AI'],
+    link: 'https://parler-ten.vercel.app',
+    images: ['/screenshots/Parler1.png', '/screenshots/Parler2.png', '/screenshots/Parler3.png', '/screenshots/Parler4.png', '/screenshots/Parler5.png'],
+  },
+  {
     title: 'Spatial GATv2 - Airbnb Demand Prediction',
     description: 'Graph neural network to classify high-demand Airbnb listings in Montreal. Built a three-layer Spatial GATv2 network (GATv2Conv, Brody et al. 2022) representing listings as nodes with spatial edges weighted by geographic proximity. Benchmarked against Logistic Regression and Gradient Boosting across accuracy, F1, and ROC-AUC, framing Gradient Boosting\'s outperformance as a publishable finding on GNN limits in feature-dominant regimes. Produced interactive Folium map visualizations of the listing graph.',
     tags: ['PyTorch Geometric', 'scikit-learn', 'NetworkX', 'pandas', 'folium'],

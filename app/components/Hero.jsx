@@ -79,7 +79,7 @@ export default function Hero() {
               }}
             >
               <p className="text-base sm:text-lg text-[#c7d5e0] leading-relaxed font-mono">
-                CS student at Concordia University building full stack applications, AI/ML systems, and production-grade infrastructure. Backend APIs, system design, and deployment end to end.
+                Hi, I'm Dev. I study CS at Concordia with a focus on AI/ML, and I spend most of my time building web apps, training models, and working on side projects
               </p>
             </motion.div>
 
