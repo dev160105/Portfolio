@@ -5,6 +5,13 @@ import { motion } from 'framer-motion';
 
 const projects = [
   {
+    title: 'Cull',
+    description: 'Cull is a Windows desktop app that lets you triage every screenshot the moment you take it. Pressing Ctrl+PrtScn pops up a preview card where you can save, copy, crop, or delete in one click, and if you ignore it, the card shrinks to a slim strip and fades out. Built the full product with Rust and Tauri v2 on a React and TypeScript frontend: a theme system with Mica, light, dark and 9 color presets, crop and annotation, configurable shortcuts, and a ~1.9 MB installer. Shipped it publicly with a freemium model and a one-time Pro tier, plus a landing page with email integration via Resend.',
+    tags: ['Rust', 'Tauri', 'TypeScript', 'React', 'Vercel'],
+    link: 'https://cull.live',
+    images: ['/screenshots/Cull1.jpg', '/screenshots/Cull2.jpg', '/screenshots/Cull3.jpg', '/screenshots/Cull4.jpg'],
+  },
+  {
     title: 'Flâneur',
     description: 'Flâneur is a full stack travel discovery platform that helps users find hidden gem activities globally using interactive maps and advanced filtering. Built the backend with FastAPI deployed on AWS EC2, handling complex geospatial queries for real-time location-based data. Designed a responsive UI with React and Tailwind CSS, and implemented secure API endpoints with proper validation against SQL injection.',
     tags: ['React', 'FastAPI', 'AWS', 'Python', 'Tailwind CSS'],
